@@ -1,0 +1,20 @@
+{
+  "name": "pyrad",
+  "package": "pyrad",
+  "version": "1.0.0",
+  "title": "مكتبة pyrad — مكتبة docs للغة APL للغة APL",
+  "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
+  "entry": "pyrad_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyrad"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyrad"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyrad"
+}
